@@ -1,14 +1,18 @@
 {
-  "id": "OxPay",
+  "manifest_version": 1,
   "type": "payment-gateway",
+  "id": "oxpay",
   "name": "OxPay Crypto Payment Gateway",
-  "description": "Accept USDT (TRC-20, TON, BEP-20, Polygon, Arbitrum, ERC-20), USDC, TON, SOL, BTC and more in FOSSBilling via OxPay (Non-Custodial Direct Wallet or Custodial Vault).",
-  "icon_url": "https://oxwallet.app/oxpay/icon.png",
-  "homepage_url": "https://oxwallet.app/oxpay",
-  "author": "OxWallet / OxLabs",
-  "author_url": "https://oxwallet.app",
+  "version": "1.0.1",
+  "description": "Accept USDT (TRC-20, TON, BEP-20, Polygon, Arbitrum, Base, ERC-20), USDC, TON, SOL, BTC and more in FOSSBilling via OxPay (0% direct non-custodial, 0.5% flat Vault, no KYC).",
+  "author": {
+    "name": "OxWallet / OxLabs",
+    "url": "https://oxwallet.app"
+  },
   "license": "MIT",
-  "version": "1.0.0",
-  "download_url": "https://github.com/Oxchanger/oxpay-fossbilling/releases/download/v1.0.0/OxPay.zip",
-  "minimum_boxbilling_version": "0.6.0"
+  "homepage_url": "https://oxwallet.app/oxpay",
+  "requires": {
+    "fossbilling": ">=0.6.0",
+    "php": ">=8.1"
+  }
 }

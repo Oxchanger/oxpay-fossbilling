@@ -8,13 +8,13 @@
  * @package   OxPay\FOSSBilling
  * @author    OxWallet / OxLabs <https://oxwallet.app/oxpay>
  * @license   MIT
- * @version   1.0.0
+ * @version   1.0.1
  * @link      https://github.com/Oxchanger/oxpay-fossbilling
  */
 
 class Payment_Adapter_OxPay implements \FOSSBilling\InjectionAwareInterface
 {
-    public const PLUGIN_VERSION = '1.0.0';
+    public const PLUGIN_VERSION = '1.0.1';
 
     /** @var array<string, mixed> */
     private array $config = [];
